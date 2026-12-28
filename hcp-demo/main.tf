@@ -37,6 +37,7 @@ resource "google_storage_bucket" "demo" {
 
   labels = {
     managed-by = "hcp-terraform"
+    purpose = "exam-demo"
   }
 }
 
