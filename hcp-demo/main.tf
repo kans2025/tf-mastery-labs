@@ -1,3 +1,4 @@
+# new label added
 terraform {
   cloud {
     organization = "kloud"
@@ -37,6 +38,7 @@ resource "google_storage_bucket" "demo" {
 
   labels = {
     managed-by = "hcp-terraform"
+    purpose = "exam-demo"
   }
 }
 
